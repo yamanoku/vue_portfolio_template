@@ -27,7 +27,7 @@
     "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
     "vite-plugin-pwa": "2.0.0",
     "vite-plus": "1.8.0",
-    "vize": "0.815.0"
+    "vize": "0.817.0"
   },
   "overrides": {
     "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001"
