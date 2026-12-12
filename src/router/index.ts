@@ -1,4 +1,5 @@
-import { createRouter, createWebHashHistory } from "vue-router";
+import { createRouter, createWebHistory, type RouterHistory } from "vue-router";
+import { createNavigationHistory } from "vue-router/experimental";
 import Main from "@/components/pages/Main.vue";
 import Detail from "@/components/pages/Detail.vue";
 import Profile from "@/components/pages/Profile.vue";
@@ -31,8 +32,15 @@ const routes = [
   },
 ];
 
+// Experimental (vue-router 5.7). Hash bases are unsupported, so browsers
+// without Navigation API fall back to the History API. Router state is stored
+// on navigation.currentEntry; window.history.state stays null.
+const history = (
+  "navigation" in window ? createNavigationHistory() : createWebHistory()
+) as RouterHistory;
+
 const router = createRouter({
-  history: createWebHashHistory(),
+  history,
   routes,
   scrollBehavior(to, _from, savedPosition) {
     if (savedPosition) {
