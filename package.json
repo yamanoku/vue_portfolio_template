@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "vue": "3.5.47",
-    "vue-router": "5.5.3"
+    "vue-router": "5.7.1"
   },
   "devDependencies": {
     "@vite-pwa/assets-generator": "2.0.0",
