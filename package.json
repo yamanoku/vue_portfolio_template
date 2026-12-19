@@ -24,13 +24,13 @@
     "@vizejs/vite-plugin": "0.916.0",
     "normalize.css": "8.0.1",
     "typescript": "7.1.2",
-    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4000",
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4001",
     "vite-plugin-pwa": "2.0.0",
-    "vite-plus": "1.11.0",
+    "vite-plus": "1.11.1",
     "vize": "0.885.0"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4000"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4001"
   },
   "browserslist": [
     "> 1%",
