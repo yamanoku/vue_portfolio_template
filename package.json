@@ -21,7 +21,7 @@
   "devDependencies": {
     "@vite-pwa/assets-generator": "2.0.0",
     "@vitejs/plugin-vue": "6.1.2",
-    "@vizejs/vite-plugin": "0.924.0",
+    "@vizejs/vite-plugin": "0.926.0",
     "normalize.css": "8.0.1",
     "typescript": "7.1.2",
     "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4001",
